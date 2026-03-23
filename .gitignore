@@ -1,0 +1,11 @@
+# Bỏ qua thư viện thư mục
+backend/node_modules/
+frontend/node_modules/
+
+# Bỏ qua các file build
+frontend/dist/
+
+# Bỏ qua file môi trường và log hệ thống
+.env
+npm-debug.log
+.DS_Store
